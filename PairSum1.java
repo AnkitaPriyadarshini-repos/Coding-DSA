@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+
+import org.w3c.dom.Node;
 public class PairSum1 {
     // Brute Force
     public static boolean PairSum1(ArrayList<Integer> list, int target) {
