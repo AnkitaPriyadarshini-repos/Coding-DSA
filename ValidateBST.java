@@ -1,4 +1,4 @@
-public class ValidBST {
+public class ValidateBST {
     static class Node {
         int data;
         Node left, right;
@@ -33,28 +33,20 @@ public class ValidBST {
 
     // Validate BST using min-max logic
     public static boolean isValidBST(Node root, Node min, Node max) {
-
         if (root == null) {
             return true;
         }
-
         if (min != null && root.data <= min.data) {
             return false;
         }
-
         if (max != null && root.data >= max.data) {
             return false;
         }
-
         return isValidBST(root.left, min, root)
             && isValidBST(root.right, root, max);
     }
-
-    // Main function
     public static void main(String args[]) {
-
         int values[] = {8, 5, 3, 6, 10, 11, 14};
-
         Node root = null;
 
         for (int i = 0; i < values.length; i++) {
